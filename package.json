@@ -9,9 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "jsdom": "^20.0.3",
     "next": "16.0.4",
+    "openai": "^6.9.1",
     "react": "19.2.0",
-    "react-dom": "19.2.0"
+    "react-dom": "19.2.0",
+    "xml-js": "^1.6.11"
   },
   "devDependencies": {
     "@types/node": "^20",
